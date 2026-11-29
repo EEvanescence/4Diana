@@ -736,6 +736,9 @@ func nameAndGroup(results []tester.Result) ([]string, map[string][]string) {
 			host, _ := getHostPort(r.Link, protocol)
 			country = countryOfHost(host)
 		}
+		if protocol == "wireguard" || protocol == "warp" {
+			country = ""
+		}
 
 		line := standardizeName(r.Link, protocol, len(named)+1, country)
 		named = append(named, line)
