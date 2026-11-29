@@ -1,0 +1,95 @@
+name: Sync outputs to NiREvil/vless
+
+# Copies the published outputs of this repo into NiREvil/vless/sub:
+#   Clash.yaml                    -> sub/clash-meta.yml
+#   By-protocol/hy2.txt + ss.txt  -> sub/SSTime (hy2 first, then ss;
+#                                    first 6 lines of SSTime preserved)
+#   By-protocol/cloudflare.txt    -> sub/cf-for-pattng.txt
+#   By-protocol/warp.txt          -> sub/exclave-wg.txt
+#
+# Runs a few minutes after the main "Update Configs" workflow finishes
+# successfully, with a daily fallback in case that trigger is missed.
+# Requires the repository secret NIREVIL_SYNC_TOKEN: a personal access
+# token of the NiREvil account with Contents read/write on NiREvil/vless.
+
+on:
+  workflow_run:
+    workflows: ["Update Configs"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: "45 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-to-nirevil
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Checkout 4Diana (source outputs)
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          path: source
+
+      - name: Checkout NiREvil/vless (target)
+        uses: actions/checkout@v7
+        with:
+          repository: NiREvil/vless
+          token: ${{ secrets.NIREVIL_SYNC_TOKEN }}
+          ref: main
+          path: target
+
+      - name: Copy files
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p target/sub
+
+          copy_if_exists() {
+            if [ -f "$1" ]; then
+              cp "$1" "$2"
+              echo "copied: $1 -> $2"
+            else
+              echo "::warning::missing source $1, skipped"
+            fi
+          }
+
+          copy_if_exists source/Clash.yaml target/sub/clash-meta.yml
+          copy_if_exists source/By-protocol/cloudflare.txt target/sub/cf-for-pattng.txt
+          copy_if_exists source/By-protocol/warp.txt target/sub/exclave-wg.txt
+
+          if [ -f source/By-protocol/hy2.txt ] && [ -f source/By-protocol/ss.txt ]; then
+            {
+              if [ -f target/sub/SSTime ]; then head -n 6 target/sub/SSTime; fi
+              cat source/By-protocol/hy2.txt
+              printf '\n'
+              cat source/By-protocol/ss.txt
+              printf '\n'
+            } > target/sub/SSTime.new
+            mv target/sub/SSTime.new target/sub/SSTime
+            echo "rebuilt: sub/SSTime (first 6 lines preserved, hy2 then ss)"
+          else
+            echo "::warning::hy2.txt or ss.txt missing, SSTime skipped"
+          fi
+
+      - name: Commit and push if changed
+        shell: bash
+        working-directory: target
+        run: |
+          git config user.name "Rose Sync Bot"
+          git config user.email "rose-sync@users.noreply.github.com"
+          git add sub/clash-meta.yml sub/SSTime sub/cf-for-pattng.txt sub/exclave-wg.txt
+          if git diff --cached --quiet; then
+            echo "No changes to sync."
+          else
+            git commit -m "Sync outputs from Rose"
+            git push origin HEAD:main
+          fi
