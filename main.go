@@ -404,6 +404,7 @@ func run(args []string) error {
 	sortConfigs(filteredConfigs)
 	writeCloudflareFile(filteredConfigs)
 	writeClashFile(working, filteredConfigs)
+	writeSingboxFile(working, filteredConfigs)
 	return nil
 }
 
