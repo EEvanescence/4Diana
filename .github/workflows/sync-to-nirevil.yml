@@ -6,6 +6,7 @@ name: Sync outputs to NiREvil/vless
 #                                    first 6 lines of SSTime preserved)
 #   By-protocol/cloudflare.txt    -> sub/cf-for-pattng.txt
 #   By-protocol/warp.txt          -> sub/exclave-wg.txt
+#   Singbox.json                  -> sub/singbox.json
 #
 # Runs a few minutes after the main "Update Configs" workflow finishes
 # successfully, with a daily fallback in case that trigger is missed.
@@ -32,6 +33,7 @@ jobs:
   sync:
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-26.04
+    timeout-minutes: 30
     steps:
       - name: Checkout 4Diana (source outputs)
         uses: actions/checkout@v7
@@ -63,6 +65,7 @@ jobs:
           }
 
           copy_if_exists source/Clash.yaml target/sub/clash-meta.yml
+          copy_if_exists source/Singbox.json target/sub/singbox.json
           copy_if_exists source/By-protocol/cloudflare.txt target/sub/cf-for-pattng.txt
           copy_if_exists source/By-protocol/warp.txt target/sub/exclave-wg.txt
 
@@ -85,8 +88,8 @@ jobs:
         working-directory: target
         run: |
           git config user.name "Rose Sync Bot"
-          git config user.email "rose-sync@users.noreply.github.com"
-          git add sub/clash-meta.yml sub/SSTime sub/cf-for-pattng.txt sub/exclave-wg.txt
+          git config user.email "362610422+RoseSync-Bot@users.noreply.github.com"
+          git add sub/clash-meta.yml sub/singbox.json sub/SSTime sub/cf-for-pattng.txt sub/exclave-wg.txt
           if git diff --cached --quiet; then
             echo "No changes to sync."
           else
