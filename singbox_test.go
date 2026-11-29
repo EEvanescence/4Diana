@@ -90,8 +90,32 @@ func TestBuildSingboxConfig(t *testing.T) {
 	if route["final"] != "Rose Auto" {
 		t.Errorf("route.final = %v, want Rose Auto", route["final"])
 	}
-	if _, hasRules := route["rules"]; hasRules {
-		t.Error("route must not contain rules")
+	rules, _ := route["rules"].([]any)
+	if len(rules) != 1 {
+		t.Fatalf("route.rules = %v, want only the hijack-dns rule", route["rules"])
+	}
+	rule, _ := rules[0].(map[string]any)
+	if rule["action"] != "hijack-dns" {
+		t.Errorf("route rule = %v, want hijack-dns only (no routing rules)", rule)
+	}
+	if route["default_domain_resolver"] != "direct-dns" {
+		t.Errorf("default_domain_resolver = %v, want direct-dns", route["default_domain_resolver"])
+	}
+
+	inbounds, _ := cfg["inbounds"].([]any)
+	hasTun := false
+	for _, in := range inbounds {
+		if m, _ := in.(map[string]any); m["type"] == "tun" && m["auto_route"] == true {
+			hasTun = true
+		}
+	}
+	if !hasTun {
+		t.Error("config has no auto_route tun inbound (client stays in proxy mode)")
+	}
+
+	dns, _ := cfg["dns"].(map[string]any)
+	if dns["final"] != "proxy-dns" {
+		t.Errorf("dns.final = %v, want proxy-dns", dns["final"])
 	}
 }
 

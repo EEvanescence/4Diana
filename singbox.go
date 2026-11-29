@@ -125,11 +125,35 @@ func buildSingboxConfig(results []tester.Result, named []string, cfRanges []*net
 
 	cfg := map[string]any{
 		"log": map[string]any{"level": "warn", "timestamp": true},
+		"dns": map[string]any{
+			"servers": []any{
+				map[string]any{"type": "udp", "tag": "proxy-dns", "server": "1.1.1.1", "detour": singboxGroupTag},
+				map[string]any{"type": "tcp", "tag": "direct-dns", "server": "8.8.8.8"},
+				map[string]any{"type": "local", "tag": "local-dns"},
+			},
+			"final": "proxy-dns",
+		},
 		"inbounds": []any{
+			map[string]any{
+				"type":       "tun",
+				"tag":        "tun-in",
+				"address":    []string{"172.19.0.1/30", "fdfe:dcba:9876::1/126"},
+				"mtu":        1500,
+				"auto_route": true,
+				"stack":      "mixed",
+			},
 			map[string]any{"type": "mixed", "tag": "mixed-in", "listen": "127.0.0.1", "listen_port": 2080},
 		},
 		"outbounds": outbounds,
-		"route":     map[string]any{"final": singboxGroupTag},
+		"route": map[string]any{
+			"rules": []any{
+				map[string]any{"protocol": "dns", "action": "hijack-dns"},
+			},
+			"final":                   singboxGroupTag,
+			"auto_detect_interface":   true,
+			"override_android_vpn":    true,
+			"default_domain_resolver": "direct-dns",
+		},
 	}
 	return cfg, stats
 }
