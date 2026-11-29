@@ -120,6 +120,30 @@ func TestSingboxHy2PortsAndPin(t *testing.T) {
 	}
 }
 
+func TestSingboxRealityDefaultsUTLS(t *testing.T) {
+	link := "vless://11111111-2222-3333-4444-555555555555@a.example.com:443?security=reality&sni=www.microsoft.com&pbk=PUBLICKEY123&type=tcp#x"
+	ob, err := singboxOutbound(link, "vless")
+	if err != nil {
+		t.Fatal(err)
+	}
+	tlsMap, _ := ob["tls"].(map[string]any)
+	utls, _ := tlsMap["utls"].(map[string]any)
+	if utls["fingerprint"] != "chrome" {
+		t.Errorf("reality without fp: utls = %v, want chrome fingerprint (sing-box requires uTLS for reality)", tlsMap["utls"])
+	}
+
+	linkFP := "vless://11111111-2222-3333-4444-555555555555@a.example.com:443?security=reality&sni=www.microsoft.com&fp=firefox&pbk=PUBLICKEY123&type=tcp#x"
+	ob, err = singboxOutbound(linkFP, "vless")
+	if err != nil {
+		t.Fatal(err)
+	}
+	tlsMap, _ = ob["tls"].(map[string]any)
+	utls, _ = tlsMap["utls"].(map[string]any)
+	if utls["fingerprint"] != "firefox" {
+		t.Errorf("reality with fp=firefox: utls = %v, want firefox kept", tlsMap["utls"])
+	}
+}
+
 func TestSingboxRejectsUnsupported(t *testing.T) {
 	cases := []string{
 		"vless://11111111-2222-3333-4444-555555555555@a.example.com:443?security=tls&type=xhttp#x",
