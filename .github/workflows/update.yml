@@ -137,8 +137,8 @@ jobs:
       - name: Commit and push changes
         shell: bash
         run: |
-          git config --global user.name "NET-Sentinel Bot"
-          git config --global user.email "224584266+NetSentinel-Bot@users.noreply.github.com"
+          git config --global user.name "Rose Sync Bot"
+          git config --global user.email "362610422+RoseSync-Bot@users.noreply.github.com"
 
           git add .
 
@@ -166,7 +166,7 @@ jobs:
       - name: Delete sub files older than 24 hours
         shell: bash
         run: |
-          echo "🧹 Checking for .txt sub files older than 24 hours..."
+          echo "Checking for .txt sub files older than 24 hours..."
           shopt -s nullglob 2>/dev/null || true
           THRESHOLD=$(($(date +%s) - 86400))
           DELETED=0
@@ -190,11 +190,11 @@ jobs:
       - name: Commit and push cleanup
         shell: bash
         run: |
-          git config --global user.name "NET-Sentinel Bot"
-          git config --global user.email "224584266+NetSentinel-Bot@users.noreply.github.com"
+          git config --global user.name "Rose Sync Bot"
+          git config --global user.email "362610422+RoseSync-Bot@users.noreply.github.com"
 
           if ! git diff --cached --quiet; then
-            git commit -m "🧹 Cleanup: Remove sub files older than 24 hours"
+            git commit -m "Cleanup: Remove sub files older than 24 hours"
             git push origin HEAD:main
           else
             echo "No cleanup changes to commit."
