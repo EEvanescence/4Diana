@@ -195,7 +195,11 @@ func sbVLESS(line string) (map[string]any, error) {
 		"uuid":        uuid,
 	}
 	if flow := params.Get("flow"); flow != "" {
-		ob["flow"] = flow
+		normalized, err := sbFlow(flow)
+		if err != nil {
+			return nil, err
+		}
+		ob["flow"] = normalized
 	}
 
 	security := strings.ToLower(params.Get("security"))
@@ -230,6 +234,16 @@ func sbVLESS(line string) (map[string]any, error) {
 		ob["transport"] = tr
 	}
 	return ob, nil
+}
+
+func sbFlow(flow string) (string, error) {
+	switch flow {
+	case "xtls-rprx-vision":
+		return flow, nil
+	case "xtls-rprx-vision-udp443":
+		return "xtls-rprx-vision", nil
+	}
+	return "", fmt.Errorf("vless flow %q not supported by sing-box", flow)
 }
 
 func sbVMess(line string) (map[string]any, error) {

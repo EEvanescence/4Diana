@@ -144,6 +144,22 @@ func TestSingboxRealityDefaultsUTLS(t *testing.T) {
 	}
 }
 
+func TestSingboxFlowNormalization(t *testing.T) {
+	link := "vless://11111111-2222-3333-4444-555555555555@a.example.com:443?security=reality&sni=www.microsoft.com&fp=chrome&pbk=PUBLICKEY123&flow=xtls-rprx-vision-udp443&type=tcp#x"
+	ob, err := singboxOutbound(link, "vless")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if ob["flow"] != "xtls-rprx-vision" {
+		t.Errorf("flow = %v, want xtls-rprx-vision (sing-box has no udp443 variant)", ob["flow"])
+	}
+
+	bad := "vless://11111111-2222-3333-4444-555555555555@a.example.com:443?security=tls&flow=some-future-flow&type=tcp#x"
+	if _, err := singboxOutbound(bad, "vless"); err == nil {
+		t.Error("unknown flow accepted, want error")
+	}
+}
+
 func TestSingboxRejectsUnsupported(t *testing.T) {
 	cases := []string{
 		"vless://11111111-2222-3333-4444-555555555555@a.example.com:443?security=tls&type=xhttp#x",
