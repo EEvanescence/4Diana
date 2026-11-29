@@ -127,8 +127,8 @@ func buildSingboxConfig(results []tester.Result, named []string, cfRanges []*net
 		"log": map[string]any{"level": "warn", "timestamp": true},
 		"dns": map[string]any{
 			"servers": []any{
-				map[string]any{"type": "tcp", "tag": "proxy-dns", "server": "8.8.8.8", "detour": singboxGroupTag},
-				map[string]any{"type": "udp", "tag": "direct-dns", "server": "8.8.8.8"},
+				map[string]any{"type": "udp", "tag": "proxy-dns", "server": "1.1.1.1", "detour": singboxGroupTag},
+				map[string]any{"type": "tcp", "tag": "direct-dns", "server": "8.8.8.8"},
 				map[string]any{"type": "local", "tag": "local-dns"},
 			},
 			"final": "proxy-dns",
