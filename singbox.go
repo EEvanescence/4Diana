@@ -208,6 +208,9 @@ func sbVLESS(line string) (map[string]any, error) {
 			return nil, fmt.Errorf("reality without public-key")
 		}
 		t := sbTLS(params.Get("sni"), clashInsecure(params), params.Get("alpn"), params.Get("fp"))
+		if _, ok := t["utls"]; !ok {
+			t["utls"] = map[string]any{"enabled": true, "fingerprint": "chrome"}
+		}
 		reality := map[string]any{"enabled": true, "public_key": pbk}
 		if sid := params.Get("sid"); sid != "" {
 			reality["short_id"] = sid
