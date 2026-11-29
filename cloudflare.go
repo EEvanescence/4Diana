@@ -126,6 +126,9 @@ func writeCloudflareFile(configs []string) {
 	var cf []string
 	for _, c := range configs {
 		proto, _, _ := strings.Cut(c, "://")
+		if proto == "wireguard" || proto == "warp" {
+			continue
+		}
 		host, _ := getHostPort(c, proto)
 		ip := net.ParseIP(strings.Trim(host, "[]"))
 		if ip == nil {
