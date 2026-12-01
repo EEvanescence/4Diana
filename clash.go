@@ -152,10 +152,7 @@ func buildClashYAML(results []tester.Result, named []string, cfRanges []*net.IPN
 	b.WriteString("\nproxy-groups:\n")
 	b.WriteString("  - name: " + yamlQuote(clashGroupName) + "\n")
 	b.WriteString("    type: url-test\n")
-	b.WriteString("    proxies:\n")
-	for _, e := range entries {
-		b.WriteString("      - " + yamlQuote(e.name) + "\n")
-	}
+	b.WriteString("    include-all: true\n")
 	b.WriteString("    url: " + yamlQuote(clashTestURL) + "\n")
 	fmt.Fprintf(&b, "    interval: %d\n", clashInterval)
 	fmt.Fprintf(&b, "    tolerance: %d\n", clashTolerance)
