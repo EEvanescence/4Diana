@@ -57,6 +57,7 @@ func TestBuildClashYAML(t *testing.T) {
 
 	for _, want := range []string{
 		"type: url-test",
+		"include-all: true",
 		"- MATCH,Rose Auto",
 		"type: \"vmess\"",
 		"type: \"vless\"",
@@ -88,9 +89,10 @@ func TestBuildClashYAML(t *testing.T) {
 	if strings.Contains(out, "\t") {
 		t.Error("output contains tab characters (invalid YAML indentation)")
 	}
-	// Every proxy name must appear once in proxies: and once in the group.
-	if got := strings.Count(out, "\"Rose | VMESS | 1\""); got != 2 {
-		t.Errorf("vmess name appears %d times, want 2 (proxy + group)", got)
+	// With include-all the group does not repeat the proxy names; each
+	// name appears exactly once, in the proxies: list itself.
+	if got := strings.Count(out, "\"Rose | VMESS | 1\""); got != 1 {
+		t.Errorf("vmess name appears %d times, want 1 (proxies only)", got)
 	}
 }
 
