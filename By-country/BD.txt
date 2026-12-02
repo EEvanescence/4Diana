@@ -1,0 +1,1 @@
+vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@213.171.26.214:80?security=tls&flow=xtls-rprx-vision&fp=chrome&sni=de.drom-buy.help#Rose%20%7C%20%F0%9F%87%A7%F0%9F%87%A9%20BD%20%7C%20VLESS%20%7C%203401
