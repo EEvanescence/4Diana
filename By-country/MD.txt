@@ -1,1 +1,0 @@
-vless://5f7d0b15-9e2d-4e55-843c-b768239f5749@143.246.200.104:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=fi3.yndx-game.com#Rose%20%7C%20%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20VLESS%20%7C%205445
