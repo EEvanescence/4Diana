@@ -1,1 +1,2 @@
-vless://147f73a2-e01e-4c6e-808a-3708647a8dd2@131.123.31.3:443?security=tls&sni=dedvps1.darklinesrv.com&alpn=h2%2Chttp%2F1.1&fp=firefox&type=grpc&serviceName=mobile.api.Event#Rose%20%7C%20%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20VLESS%20%7C%202693
+vless://d54a7bcb-8ef0-4048-8098-e1864293880c@143.246.213.7:443?flow=xtls-rprx-vision&security=reality&sni=m0ld0.vvzzkontaktezzvv.garden&fp=random&pbk=W-zf_ncm9sYALF5EqvUsxqTkYGdAw-tQczT2SqwVMGE&sid=ff776ff77be48b88#Rose%20%7C%20%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20VLESS%20%7C%201030
+vless://f8ac019a-c54a-4a7b-b191-3aea35eff80e@143.246.200.104:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=fi3.yndx-game.com#Rose%20%7C%20%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20VLESS%20%7C%204109
