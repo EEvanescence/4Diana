@@ -110,6 +110,7 @@ var protocols = []string{"vmess", "vless", "trojan", "ss", "ssr", "hy2", "hyster
 var links = []string{ // Base64
 	"http://www.xrayvip.com/free.txt",
 	"https://shadowmere.xyz/api/b64sub",
+	"https://shadows-back.pages.dev/all",
 	"https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all",
 	"https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt",
 	"https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt",
