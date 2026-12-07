@@ -1,3 +1,1 @@
-trojan://2c366360-0333-4738-9423-6d5b378e3594@zhilegelian444.bpca2026.top:443?type=ws&security=tls&sni=zhilegelian444.bpca2026.top&path=/images&host=zhilegelian444.bpca2026.top#Rose%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20TW%20%7C%20TROJAN%20%7C%20968
-vless://2c366360-0333-4738-9423-6d5b378e3594@tww.cf.877774.xyz:443?security=tls&type=ws&path=%2Fimages&host=tw1.bbusxxxh.top&sni=tw1.bbusxxxh.top&fp=chrome#Rose%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20TW%20%7C%20VLESS%20%7C%201945
-vless://2c366360-0333-4738-9423-6d5b378e3594@tww.cf.877774.xyz:443?host=tw1.bbusxxxh.top&path=%2Fimages&security=tls&sni=tw1.bbusxxxh.top&type=ws#Rose%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20TW%20%7C%20VLESS%20%7C%205153
+vless://9c462694-93fe-4b43-a3a1-bc458d65de82@lt-tcp.h1.vpnprime.ru:443?type=tcp&security=reality&fp=firefox&pbk=QZsbrRTzJ-nze9D4BJxREqxDBExpyszYpdkK9qO8Jls&sid=d50682df18259eac&sni=a96401t.lt5.hopnode.icu#Rose%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20TW%20%7C%20VLESS%20%7C%204035
