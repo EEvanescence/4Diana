@@ -1,1 +1,0 @@
-vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@wallweb-c24d-3e0d-2uwfg2.cranl.net:443?encryption=none&security=tls&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome&type=ws&path=%2Fvless#Rose%20%7C%20%F0%9F%87%B8%F0%9F%87%AE%20SI%20%7C%20VLESS%20%7C%204537
