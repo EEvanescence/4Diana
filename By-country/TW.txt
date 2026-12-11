@@ -1,1 +1,1 @@
-trojan://aa2a99aedbb0487a@203.74.127.194:20005?security=tls&sni=it194.pacemakere.com#Rose%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20TW%20%7C%20TROJAN%20%7C%203893
+vless://3963f2bd-4aea-4461-b8e5-d485c76de9ce@154.9.247.40:443?&security=reality&flow=xtls-rprx-vision&pbk=5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I&sid=67e88077ab331caa&fp=chrome&sni=www.cloudflare.com&type=tcp&headerType=none&host=www.cloudflare.com&path=%2F#Rose%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20TW%20%7C%20VLESS%20%7C%20258
