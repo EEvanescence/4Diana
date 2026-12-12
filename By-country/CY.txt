@@ -1,0 +1,1 @@
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?encryption=none&fp=chrome&headerType=none&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&security=reality&sid=1463e3da6fb051f8&sni=95e489t.pl17.hopnode.icu&type=tcp#Rose%20%7C%20%F0%9F%87%A8%F0%9F%87%BE%20CY%20%7C%20VLESS%20%7C%202693
