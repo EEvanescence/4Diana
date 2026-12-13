@@ -1,0 +1,1 @@
+vless://c727715d-263a-0001-a832-9d1b1d9706e9@net.ivoryglen.org:443?encryption=none&type=grpc&security=tls&sni=net.ivoryglen.org&fp=firefox&alpn=h2%2Chttp/1.1&serviceName=media.v2.PushViIogc8#Rose%20%7C%20%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20VLESS%20%7C%202453
