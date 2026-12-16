@@ -1,1 +1,2 @@
-vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@194.180.191.200:443?encryption=none&security=tls&sni=v2n5.11676767.xyz&fp=firefox&type=ws&host=v2n5.11676767.xyz&path=%2Fdoujin%2Fchannels%2Fcb#Rose%20%7C%20%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20VLESS%20%7C%202840
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.196.73:19999#Rose%20%7C%20%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20SS%20%7C%2080
+vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@194.180.191.200:443?encryption=none&security=tls&sni=v2n5.11676767.xyz&fp=firefox&type=ws&host=v2n5.11676767.xyz&path=%2Fdoujin%2Fchannels%2Fcb#Rose%20%7C%20%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20VLESS%20%7C%204619

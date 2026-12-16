@@ -1,1 +1,0 @@
-vless://50414e45-4c5f-5a45-5553-ccc0e8cd3a83@92.53.190.167:443?encryption=none&security=tls&sni=fgzb39ezu86s.ycz7syeeu3is.workers.dev&type=ws&host=fgzb39ezu86s.ycz7syeeu3is.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2Fccc0e8cd3a83fp%3Dunsafe#Rose%20%7C%20%F0%9F%87%B8%F0%9F%87%AE%20SI%20%7C%20VLESS%20%7C%202796
