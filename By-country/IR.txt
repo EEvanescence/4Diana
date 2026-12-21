@@ -1,1 +1,1 @@
-vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?type=ws&security=tls&fp=chrome&sni=uk.safebridge.ir&host=uk.safebridge.ir#Rose%20%7C%20%F0%9F%87%AE%F0%9F%87%B7%20IR%20%7C%20VLESS%20%7C%205806
+vless://------BanV2ray-----@176.117.107.117:6282?host=cloudflare.com&headerType=http&security=reality&pbk=VhyfnOF1CX3nlJEEyB8L3e3o25rTTSyOvWfjUppNFnc&fp=chrome&sni=cloudflare.com#Rose%20%7C%20%F0%9F%87%AE%F0%9F%87%B7%20IR%20%7C%20VLESS%20%7C%209079
