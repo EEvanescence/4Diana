@@ -1,0 +1,1 @@
+vless://2b0dc17b-3558-433e-98b3-2782ef5bffec@5.253.29.78:443?flow=xtls-rprx-vision&security=reality&sni=in-ufo.maxleshax.icu&fp=firefox&pbk=mm0FHaByUL1-0Ova1uMe-2lfwHnz1YPAR6M7oUquAxo&sid=44be633210db6500&encryption=none&type=tcp#Rose%20%7C%20%F0%9F%87%A8%F0%9F%87%BE%20CY%20%7C%20VLESS%20%7C%202014
