@@ -1,40 +1,110 @@
 # V2Ray Config Update Summary
-Generated on: 2026-12-25 13:33:56 UTC
+Generated on: 2026-12-26 12:50:48 UTC
 
 ## Configuration Statistics
-- Total unique configurations: 12866
+- Total unique configurations: 8638
 - Protocol breakdown:
-  - vmess: 3516 configs
-  - vless: 6586 configs
-  - trojan: 39 configs
-  - ss: 1706 configs
+  - vmess: 2161 configs
+  - vless: 4469 configs
+  - trojan: 25 configs
+  - ss: 1346 configs
   - ssr: 0 configs
-  - hy2: 25 configs
+  - hy2: 40 configs
   - tuic: 0 configs
-  - warp: 994 configs
+  - warp: 597 configs
 
 ## Performance
-- Processing time: 725.95 seconds
-- Fetched lines: 313977
-- Protocol-matched & valid: 286435 (invalid/non-matching: 27542)
-- Duplicates removed: 203345 (71.0% of matched)
-- Unique configurations after dedup: 83090
-- TCP unreachable removed: 39303
-- Candidates sent to live test: 43787
-- Passed live test: 12866 (4.10% of fetched, 29.4% of candidates)
+- Processing time: 600.56 seconds
+- Fetched lines: 106573
+- Protocol-matched & valid: 83732 (invalid/non-matching: 22841)
+- Duplicates removed: 46959 (56.1% of matched)
+- Unique configurations after dedup: 36773
+- TCP unreachable removed: 16372
+- Candidates sent to live test: 20401
+- Passed live test: 8638 (8.11% of fetched, 42.3% of candidates)
 
 ## ⚠️ Failed Links (404 or Errors)
 The following sources could not be reached or returned no data:
+- https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Protocols/trojan.txt (HTTP 503)
+- https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/sub.txt (HTTP 503)
+- https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/vmess.txt (HTTP 503)
+- https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/ss_iran.txt (HTTP 503)
 - https://shadowmere.xyz/api/b64sub (HTTP 403)
-- https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt (HTTP 200)
-- https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/vless.txt (HTTP 404)
-- https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/shadowsocks.txt (HTTP 404)
-- https://mifa.world/axe (HTTP 403)
-- https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Splitted-By-Protocol/ss.txt (HTTP 404)
-- https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub2.txt (HTTP 404)
-- https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub3.txt (HTTP 404)
-- https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/all_extracted_configs.txt (HTTP 404)
-- https://github.com/Epodonios/v2ray-configs/raw/main/All_Configs_Sub.txt (HTTP 404)
-- https://raw.githubusercontent.com/mfuu/v2ray/master/v2ray (HTTP 404)
-- https://raw.githubusercontent.com/PrinceVSFX/Adapt-Configs/main/Configs/Black_list.txt (HTTP 404)
+- https://raw.githubusercontent.com/SeyedNG/proxy/refs/heads/main/configs/proxy_configs_tested.txt (HTTP 503)
+- https://raw.githubusercontent.com/Created-By/Telegram--Eag1e_YT/refs/heads/main/Hiddify-Next (HTTP 503)
+- https://raw.githubusercontent.com/zieng2/wl/refs/heads/main/vless_lite.txt (HTTP 503)
+- https://raw.githubusercontent.com/IranUnlocked/Sub/refs/heads/main/Sub-IranUnlocked.txt (HTTP 503)
+- https://raw.githubusercontent.com/v2FreeHub/v2hub-configs/refs/heads/main/Sub-AutoUpdate (HTTP 503)
+- https://raw.githubusercontent.com/PrinceVSFX/Adapt-Configs/main/Configs/Black_list.txt (HTTP 503)
+- https://raw.githubusercontent.com/hiztin/VLESS-PO-GRIBI/main/deploy/subscriptions/1.txt (HTTP 503)
+- https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vless.txt (HTTP 503)
+- https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/1.txt (HTTP 503)
+- https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt (HTTP 503)
+- https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt (HTTP 503)
+- https://raw.githubusercontent.com/NiREvil/vless/refs/heads/main/sub/SSTime (HTTP 503)
+- https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/refs/heads/main/output/base64/mix-uri (HTTP 503)
+- https://raw.githubusercontent.com/teknovpnhub/v2ray-subscription/refs/heads/main/servers.txt (HTTP 503)
+- https://raw.githubusercontent.com/hamedp-71/Sub_Checker_Creator/refs/heads/main/final.txt (HTTP 503)
 - https://gh-proxy.com/raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou66.txt (HTTP 404)
+- https://raw.githubusercontent.com/rango-cfs/NewCollector/refs/heads/main/v2ray_links.txt (HTTP 503)
+- https://raw.githubusercontent.com/MrBihal/Hddify/refs/heads/main/HDDIFY (HTTP 503)
+- https://raw.githubusercontent.com/barry-far/V2ray-config/main/Splitted-By-Protocol/ss.txt (HTTP 503)
+- https://raw.githubusercontent.com/barry-far/V2ray-config/main/Splitted-By-Protocol/vmess.txt (HTTP 503)
+- https://raw.githubusercontent.com/barry-far/V2ray-config/main/Splitted-By-Protocol/vless.txt (HTTP 503)
+- https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity (HTTP 503)
+- https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/vless.txt (HTTP 404)
+- https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/httpupgrade.txt (HTTP 503)
+- https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/shadowsocks.txt (HTTP 404)
+- https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/refs/heads/main/vless.html (HTTP 503)
+- https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/vmess.txt (HTTP 503)
+- https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/mixed_iran.txt (HTTP 503)
+- https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt (HTTP 503)
+- https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt (HTTP 503)
+- https://raw.githubusercontent.com/10ium/free-config/refs/heads/main/HighSpeed.txt (HTTP 503)
+- https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/trojan (HTTP 503)
+- https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_BASE64.txt (HTTP 503)
+- https://raw.githubusercontent.com/10ium/base64-encoder/main/encoded/10ium_mixed_iran.txt (HTTP 503)
+- https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt (HTTP 503)
+- https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/shadowsocks.txt (HTTP 503)
+- https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/hysteria2.txt (HTTP 503)
+- https://raw.githubusercontent.com/Firmfox/proxify/main/v2ray_configs/subscriptions/subscription-1.txt (HTTP 503)
+- https://raw.githubusercontent.com/Firmfox/proxify/main/v2ray_configs/separated_by_protocol/vmess.txt (HTTP 503)
+- https://mifa.world/axe (HTTP 403)
+- https://raw.githubusercontent.com/HosseinKoofi/GO_V2rayCollector/main/mixed_iran.txt (HTTP 503)
+- https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/vmess_iran.txt (HTTP 503)
+- https://raw.githubusercontent.com/HosseinKoofi/GO_V2rayCollector/main/mixed_iran.txt (HTTP 503)
+- https://raw.githubusercontent.com/Argh94/Proxy-List/refs/heads/main/All_Config.txt (HTTP 503)
+- https://raw.githubusercontent.com/Argh94/Proxy-List/refs/heads/main/ShadowSocks.txt (HTTP 503)
+- https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Vmess.txt (HTTP 503)
+- https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Germany.txt (HTTP 503)
+- https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector_Py/refs/heads/main/sub/Mix/mix.txt (HTTP 503)
+- https://raw.githubusercontent.com/liketolivefree/kobabi/main/sub_all.txt (HTTP 503)
+- https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/refs/heads/main/mix/sub.html (HTTP 503)
+- https://raw.githubusercontent.com/10ium/ScrapeAndCategorize/refs/heads/main/output_configs/Vless.txt (HTTP 503)
+- https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Splitted-By-Protocol/ss.txt (HTTP 503)
+- https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub3.txt (HTTP 503)
+- https://github.com/Epodonios/v2ray-configs/raw/main/All_Configs_Sub.txt (HTTP 404)
+- https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vmess.txt (HTTP 503)
+- https://raw.githubusercontent.com/Kolandone/v2raycollector/refs/heads/main/config.txt (HTTP 503)
+- https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub2.txt (HTTP 404)
+- https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/trojan.txt (HTTP 503)
+- https://raw.githubusercontent.com/shabane/kamaji/refs/heads/master/hub/merged.txt (HTTP 503)
+- https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/all_extracted_configs.txt (HTTP 404)
+- https://raw.githubusercontent.com/ndsphonemy/proxy-sub/refs/heads/main/speed.txt (HTTP 503)
+- https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt (HTTP 503)
+- https://raw.githubusercontent.com/NiREvil/vless/refs/heads/main/sub/v2rayng-wg.txt (HTTP 503)
+- https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/refs/heads/main/protocols/wireguard.txt (HTTP 503)
+- https://raw.githubusercontent.com/frank-vpl/servers/refs/heads/main/irbox (HTTP 503)
+- https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub6.txt (HTTP 503)
+- https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub7.txt (HTTP 503)
+- https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub8.txt (HTTP 503)
+- https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/sub.txt (HTTP 503)
+- https://raw.githubusercontent.com/bskertt-cmd/vpn-has/refs/heads/main/keys.txt (HTTP 503)
+- https://raw.githubusercontent.com/liMilCo/v2r/refs/heads/main/pro/vless.txt (HTTP 503)
+- https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/refs/heads/main/protocols/vmess.txt (HTTP 503)
+- https://raw.githubusercontent.com/mfuu/v2ray/master/v2ray (HTTP 404)
+- https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/refs/heads/main/protocols/hy2.txt (HTTP 503)
+- https://raw.githubusercontent.com/liMilCo/v2r/refs/heads/main/pro/hysteria.txt (HTTP 503)
+- https://raw.githubusercontent.com/liMilCo/v2r/refs/heads/main/pro/ss.txt (HTTP 503)
+- https://raw.githubusercontent.com/ts-sf/fly/main/v2 (HTTP 503)
+- https://raw.githubusercontent.com/yebekhe/vpn-fail/refs/heads/main/sub-link (HTTP 503)
