@@ -1,0 +1,1 @@
+vless://0c2f6be2-2152-412f-8919-fb6d5ebecb33@38.54.2.249:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=AZtOSag0TsRi6PqB5a8neLmsMZf2i9yRT-CsbTBI0HI&sid=77c67b671efb02c2&encryption=none&type=tcp#Rose%20%7C%20%F0%9F%87%A7%F0%9F%87%AD%20BH%20%7C%20VLESS%20%7C%205293
