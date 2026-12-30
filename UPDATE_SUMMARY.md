@@ -1,38 +1,38 @@
 # V2Ray Config Update Summary
-Generated on: 2026-12-29 14:58:30 UTC
+Generated on: 2026-12-30 14:18:36 UTC
 
 ## Configuration Statistics
-- Total unique configurations: 13270
+- Total unique configurations: 13190
 - Protocol breakdown:
-  - vmess: 3322 configs
-  - vless: 6942 configs
-  - trojan: 23 configs
-  - ss: 2004 configs
+  - vmess: 3971 configs
+  - vless: 6701 configs
+  - trojan: 22 configs
+  - ss: 1973 configs
   - ssr: 0 configs
-  - hy2: 40 configs
+  - hy2: 32 configs
   - tuic: 0 configs
-  - warp: 939 configs
+  - warp: 491 configs
 
 ## Performance
-- Processing time: 782.34 seconds
-- Fetched lines: 289364
-- Protocol-matched & valid: 261900 (invalid/non-matching: 27464)
-- Duplicates removed: 180982 (69.1% of matched)
-- Unique configurations after dedup: 80918
-- TCP unreachable removed: 37685
-- Candidates sent to live test: 43233
-- Passed live test: 13270 (4.59% of fetched, 30.7% of candidates)
+- Processing time: 1499.69 seconds
+- Fetched lines: 292120
+- Protocol-matched & valid: 265720 (invalid/non-matching: 26400)
+- Duplicates removed: 184103 (69.3% of matched)
+- Unique configurations after dedup: 81617
+- TCP unreachable removed: 37816
+- Candidates sent to live test: 43801
+- Passed live test: 13190 (4.52% of fetched, 30.1% of candidates)
 
 ## ⚠️ Failed Links (404 or Errors)
 The following sources could not be reached or returned no data:
-- https://shadowmere.xyz/api/b64sub (HTTP 403)
-- https://raw.githubusercontent.com/PrinceVSFX/Adapt-Configs/main/Configs/Black_list.txt (HTTP 404)
 - https://gh-proxy.com/raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou66.txt (HTTP 404)
-- https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt (HTTP 200)
-- https://mifa.world/axe (HTTP 403)
+- https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Splitted-By-Protocol/ss.txt (HTTP 404)
+- https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub3.txt (HTTP 404)
+- https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub2.txt (HTTP 404)
+- https://raw.githubusercontent.com/PrinceVSFX/Adapt-Configs/main/Configs/Black_list.txt (HTTP 404)
 - https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/all_extracted_configs.txt (HTTP 404)
 - https://github.com/Epodonios/v2ray-configs/raw/main/All_Configs_Sub.txt (HTTP 404)
-- https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Splitted-By-Protocol/ss.txt (HTTP 404)
-- https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub2.txt (HTTP 404)
-- https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub3.txt (HTTP 404)
 - https://raw.githubusercontent.com/mfuu/v2ray/master/v2ray (HTTP 404)
+- https://shadowmere.xyz/api/b64sub (HTTP 403)
+- https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt (HTTP 200)
+- https://mifa.world/axe (HTTP 403)
