@@ -1,1 +1,0 @@
-vless://708ac540-7d10-4476-9cda-8c09535b937a@2.27.26.150:443?flow=xtls-rprx-vision&fp=firefox&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&security=reality&sid=90f9d05bf95cb335&sni=aq-1.global-cdn.org#Rose%20%7C%20%F0%9F%87%A6%F0%9F%87%B6%20AQ%20%7C%20VLESS%20%7C%203950
